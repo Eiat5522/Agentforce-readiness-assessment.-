@@ -1,0 +1,6 @@
+{
+  "name": "Agentforce Readiness",
+  "description": "A B2B SaaS landing page evaluating Agentforce readiness score.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
